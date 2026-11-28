@@ -1,0 +1,30 @@
+# -*- coding: utf-8 -*-
+# PyInstaller Windows 版本资源（--version-file）
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(9, 3, 2, 0),
+    prodvers=(9, 3, 2, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'080404B0',
+        [StringStruct(u'CompanyName', u'SDDDeskHelperMonitor'),
+         StringStruct(u'FileDescription', u'SDDDeskHelperMonitor'),
+         StringStruct(u'FileVersion', u'9.3.2.0'),
+         StringStruct(u'InternalName', u'SDDDeskHelperMonitor'),
+         StringStruct(u'LegalCopyright', u'© 2026'),
+         StringStruct(u'OriginalFilename', u'水叮咚.exe'),
+         StringStruct(u'ProductName', u'SDDDeskHelperMonitor'),
+         StringStruct(u'ProductVersion', u'9.3.2.0')])
+      ]),
+    VarFileInfo([VarStruct(u'Translation', [2052, 1200])])
+  ]
+)
