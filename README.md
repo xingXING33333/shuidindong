@@ -84,7 +84,7 @@
 
 ### 1. 直接用 exe（推荐给只是想用的人）
 
-到本仓库的 [Releases](../../releases) 页下载 `水叮咚.exe`，双击运行。单文件绿色版，不需要安装 Python、不需要安装依赖。
+到 [Releases · v9.3.2](../../releases/tag/v9.3.2) 下载 `shuidindong-9.3.2.exe`（18 MB），双击运行。单文件绿色版，不需要安装 Python、不需要安装依赖。同一页也能下到 GitHub 自动打包的源码 zip。
 
 未签名的 PyInstaller 程序被 Windows SmartScreen 或杀毒软件提示「未知发布者」属于常见误报，选择「仍要运行 / 允许」即可；介意的话可以按下面的步骤自己从源码打包。
 
